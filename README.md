@@ -1,69 +1,74 @@
-# Later 中文版 🖱️
+# Later 中文版
 
-一键保存所有 Mac 窗口状态，稍后一键恢复。
+本仓库是 [alyssaxuu/later](https://github.com/alyssaxuu/later) 的中文翻译版，基于原项目（MIT），不是原创项目。它面向 macOS，用于保存当前窗口状态并稍后恢复；本仓库 README 还描述定时恢复、保存时截图、忽略系统窗口和快捷键。
 
-<p align="center">
-  <em>下班前保存工作状态，第二天一键恢复</em>
-</p>
+## 功能
 
-## ✨ 功能
+- 保存并恢复当前打开的应用窗口状态。
+- 设置延后 15 分钟、30 分钟、1 小时或 5 小时恢复。
+- 保存时生成截图预览。
+- 配置隐藏或关闭应用、忽略系统窗口等选项。
+- 快捷键：⌘⇧L 保存，⌘⇧R 恢复（按本仓库 README）。
 
-- 🖱️ **一键保存** — 保存当前所有打开的应用窗口
-- 🔄 **一键恢复** — 稍后一键恢复所有窗口
-- ⏰ **定时恢复** — 设置 15 分钟/30 分钟/1 小时/5 小时后自动恢复
-- 📸 **截图预览** — 保存时自动截图，方便回忆
-- ⚙️ **灵活配置** — 可选择隐藏或关闭应用、忽略系统窗口等
-- ⌨️ **快捷键** — ⌘⇧L 保存，⌘⇧R 恢复
+## 截图
 
-## 🎯 使用场景
+- `[Screenshot: save-session view with captured windows — save as docs/screenshots/save-session.png]`
+- `[Screenshot: restore list and timer choices — save as docs/screenshots/restore-options.png]`
+- `[Screenshot: preferences for ignored windows and app behavior — save as docs/screenshots/settings.png]`
 
-1. **下班保存** — 保存所有工作窗口，第二天一键恢复
-2. **会议切换** — 保存当前工作，切换到会议相关窗口
-3. **专注模式** — 保存所有窗口，只保留当前任务
-4. **重启恢复** — 系统重启后快速恢复工作环境
+## 安装与使用
 
-## 📦 安装
+从本仓库 Releases 获取 DMG，或在 macOS 上打开 `xcode/Later.xcworkspace` 并用 Xcode 构建。启动后保存当前窗口组，之后手动恢复或设置延时恢复。使用屏幕录制/辅助功能相关能力时，请按系统提示授予必要权限；具体权限需求请以实际构建版本为准。
 
-### 方式一：下载 DMG
-从 [Releases](https://github.com/maxzxq2026/later-zh/releases) 下载 `Later.dmg`，拖入 Applications 文件夹。
+本仓库 README 称截图保存在本地 `~/Documents/screenshot.jpg`，并称不联网、不上传数据；请对照当前版本验证这些隐私说明。
 
-### 方式二：从源码构建
-```bash
-git clone https://github.com/maxzxq2026/later-zh.git
-cd later-zh/xcode
-open Later.xcworkspace
-```
-在 Xcode 中构建并运行。
+## FAQ
 
-## ⚙️ 设置选项
+**这是原版 Later 吗？** 这是 [alyssaxuu/later](https://github.com/alyssaxuu/later) 的中文翻译版，保留原项目功能的说法来自本仓库 README。
 
-| 选项 | 说明 |
-|------|------|
-| 登录时启动 | 开机自动启动 Later |
-| 忽略系统窗口 | 保存时忽略 Finder、系统设置等 |
-| 恢复时关闭应用 | 恢复前先关闭所有应用 |
-| 保持窗口打开 | 保存时只隐藏不关闭应用 |
-| 定时恢复 | 设置自动恢复时间 |
+**有快捷键吗？** README 列出 ⌘⇧L 保存、⌘⇧R 恢复。
 
-## ⌨️ 快捷键
+**许可证是什么？** 本仓库元数据标注 MIT；请查看随仓库提供的 LICENSE。原项目：[alyssaxuu/later](https://github.com/alyssaxuu/later)。
 
-| 快捷键 | 功能 |
-|--------|------|
-| ⌘⇧L | 保存当前窗口 |
-| ⌘⇧R | 恢复保存的窗口 |
+## 出处与许可证
 
-## 🔒 隐私
+中文翻译版，基于原项目 [alyssaxuu/later](https://github.com/alyssaxuu/later)，MIT License。请保留并遵循原项目许可证及版权声明。
 
-- 截图仅保存在本地 `~/Documents/screenshot.jpg`
-- 不联网，不上传任何数据
-- 所有设置存储在本地 UserDefaults
+---
 
-## 🙏 致谢
+# 中文说明
 
-原项目：[alyssaxuu/later](https://github.com/alyssaxuu/later)
+本仓库是 [alyssaxuu/later](https://github.com/alyssaxuu/later) 的中文翻译版，基于原项目（MIT），并非原创。它面向 macOS，用于保存当前窗口状态并稍后恢复。本仓库 README 还介绍定时恢复、保存截图、忽略系统窗口和快捷键。
 
-本项目为原版的中文翻译版本，保留所有原始功能。
+## 功能
 
-## 📄 许可证
+- 一键保存并恢复当前打开的应用窗口。
+- 可选 15 分钟、30 分钟、1 小时或 5 小时后恢复。
+- 保存时生成截图预览。
+- 可设置隐藏或关闭应用、忽略系统窗口等行为。
+- README 列出的快捷键：⌘⇧L 保存，⌘⇧R 恢复。
 
-与原项目相同，详见 [LICENSE](LICENSE)。
+## 截图
+
+- `[截图：显示保存窗口组及已捕获窗口，保存为 docs/screenshots/save-session.png]`
+- `[截图：显示恢复列表与定时选项，保存为 docs/screenshots/restore-options.png]`
+- `[截图：显示忽略窗口及应用行为设置，保存为 docs/screenshots/settings.png]`
+
+## 安装与使用
+
+从本仓库 Releases 下载 DMG，或在 macOS 上用 Xcode 打开 `xcode/Later.xcworkspace` 构建。启动后保存当前窗口组，再手动恢复或设置延时恢复。若系统提示需要屏幕录制或辅助功能等权限，请按需授权；具体要求以实际构建版本为准。
+
+本仓库 README 称截图保存在本机 `~/Documents/screenshot.jpg`，并称不联网、不上传数据；请核对当前版本再保留这些隐私说明。
+
+## 常见问题
+
+**这是原版 Later 吗？** 不是。本仓库是 [alyssaxuu/later](https://github.com/alyssaxuu/later) 的中文翻译版；保留原功能的说法来自本仓库 README。
+
+**支持快捷键吗？** README 列出 ⌘⇧L 保存和 ⌘⇧R 恢复。
+
+**许可证是什么？** 仓库元数据标注 MIT，请查看仓库 LICENSE。原项目：[alyssaxuu/later](https://github.com/alyssaxuu/later)。
+
+## 出处与许可证
+
+中文翻译版，基于 [alyssaxuu/later](https://github.com/alyssaxuu/later)，MIT License。请保留并遵循原项目许可证与版权声明。
+
